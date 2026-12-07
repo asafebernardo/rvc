@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RVC</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>RVC</h1>
+      <p>Um aplicativo do Android nesta tela. O restante do celular continua com você.</p>
+    </div>
+    <p id="linkStatus" class="status">Conectando…</p>
+  </header>
+  <main>
+    <section class="panel">
+      <label for="pin">PIN do celular</label>
+      <div class="row">
+        <input id="pin" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000">
+        <button id="unlock" type="button">Entrar</button>
+      </div>
+      <p id="device" class="muted">Aguardando o celular.</p>
+      <label for="apps">Aplicativo autorizado</label>
+      <select id="apps" disabled></select>
+      <div class="row">
+        <button id="start" type="button" disabled>Transmitir</button>
+        <button id="stop" type="button" disabled>Fechar app</button>
+      </div>
+      <div class="row">
+        <button id="back" type="button" disabled>Voltar</button>
+        <button id="keyframe" type="button" disabled>Atualizar imagem</button>
+      </div>
+      <label for="text">Texto para o app</label>
+      <div class="row">
+        <input id="text" type="text" maxlength="500" placeholder="Toque no campo do app antes" disabled>
+        <button id="sendText" type="button" disabled>Enviar</button>
+      </div>
+      <p class="hint">Clique na imagem para tocar. Botão direito ou Esc volta. Setas, Enter e Backspace vão para o app.</p>
+    </section>
+    <section class="stage">
+      <canvas id="screen" tabindex="0" width="720" height="1280"></canvas>
+      <p id="videoMeta" class="muted">Sem imagem</p>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

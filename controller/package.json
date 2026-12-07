@@ -1,0 +1,17 @@
+{
+  "name": "rvc-controller",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Controle no computador para ver e usar um único app do Android.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node self-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

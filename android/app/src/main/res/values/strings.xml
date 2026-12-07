@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RVC</string>
+    <string name="loading_apps">Carregando aplicativos…</string>
+    <string name="pick_apps">Marque os apps que podem ser abertos no computador.</string>
+    <string name="need_notification">Permita as notificações. A sessão precisa ficar visível.</string>
+    <string name="shizuku_needed">Autorize o Shizuku antes de iniciar.</string>
+    <string name="shizuku_missing">Shizuku não está instalado.</string>
+    <string name="shizuku_stopped">Abra o Shizuku e inicie pela depuração sem fio.</string>
+    <string name="shizuku_unauthorized">O Shizuku está rodando, mas o RVC ainda não foi autorizado.</string>
+    <string name="shizuku_ready">Shizuku pronto.</string>
+    <string name="install_shizuku">Instalar Shizuku</string>
+    <string name="open_shizuku">Abrir Shizuku</string>
+    <string name="allow_shizuku">Autorizar</string>
+    <string name="start_session">Iniciar sessão</string>
+    <string name="stop_session">Parar sessão</string>
+    <string name="help_title">Como usar</string>
+    <string name="got_it">Entendi</string>
+    <string name="battery_unavailable">Não encontrei o ajuste de bateria.</string>
+    <string name="help"><![CDATA[O RVC abre o aplicativo marcado numa tela virtual só para o computador. A tela do celular continua livre para outro aplicativo.
+
+1. Instale o Shizuku e inicie pela depuração sem fio.
+2. Volte aqui e toque em Autorizar.
+3. Marque os aplicativos que podem ser abertos à distância.
+4. No computador, entre na pasta controller e rode npm install e depois npm start.
+5. Digite aqui o IP que o computador mostrar, por exemplo 192.168.0.10:8787, e toque em Iniciar sessão.
+6. No navegador, abra o endereço do computador, digite o PIN desta tela e escolha o app.
+
+A notificação fica visível enquanto a sessão existir. Parar encerra tudo.
+
+Android 15 normalmente bloqueia essa tela separada. O esperado é Android 11, 12, 13, 14 ou 16.
+
+Quem estiver na mesma rede e souber o PIN controla só os apps marcados. Use uma rede confiável. O RVC não transmite a tela inteira.]]></string>
+</resources>
